@@ -15,7 +15,7 @@ public class Stats {
     public void addWin(){
         wins++;
     }
-    public void addLosses(){
+    public void addLoss(){
         losses++;
     }
     public int getTotalCompetitions(){
